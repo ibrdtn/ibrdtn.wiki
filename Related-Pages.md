@@ -1,0 +1,6 @@
+* [Download](http://trac.ibr.cs.tu-bs.de/project-cm-2012-ibrdtn/wiki/download)
+* [Documentation](http://trac.ibr.cs.tu-bs.de/project-cm-2012-ibrdtn/wiki/docs)
+* [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.10.0)
+* [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
+* [IBR-DTN on Google+](https://plus.google.com/116901900295827463926)
+* [Delay Tolerant Networking Research Group](http://www.dtnrg.org/wiki)
