@@ -33,10 +33,10 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * IPv6 support
   * [[Applications|Applications]]: dtnsend, dtnrecv, dtntrigger, dtnping, dtntracepath, dtninbox, dtnoutbox, dtnstream
   * Convergence Layer
-    * TCP/IP convergence layer [http://tools.ietf.org/html/draft-irtf-dtnrg-tcp-clayer-02 draft-irtf-dtnrg-tcp-clayer-02]
+    * TCP/IP convergence layer ([draft-irtf-dtnrg-tcp-clayer-02](http://tools.ietf.org/html/draft-irtf-dtnrg-tcp-clayer-02))
     * TLS extension for TCP convergence layer by Stephen Röttger
-    * UDP/IP convergence layer [[draft-irtf-dtnrg-udp-clayer-00](http://tools.ietf.org/html/draft-irtf-dtnrg-udp-clayer-00)]
-    * IP neighbor discovery based on [[draft-irtf-dtnrg-ipnd-01](http://tools.ietf.org/html/draft-irtf-dtnrg-ipnd-01)]
+    * UDP/IP convergence layer ([draft-irtf-dtnrg-udp-clayer-00](http://tools.ietf.org/html/draft-irtf-dtnrg-udp-clayer-00))
+    * IP neighbor discovery based on ([draft-irtf-dtnrg-ipnd-01](http://tools.ietf.org/html/draft-irtf-dtnrg-ipnd-01))
     * HTTP convergence layer by Robert Heitz ([Java Servlet](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/DT-HTTP.tar))
     * IEEE 802.15.4 LoWPAN convergence layer by Stefan Schmidt
     * Generic datagram convergence layer with IEEE 802.15.4 and UDP support
