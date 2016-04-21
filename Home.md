@@ -13,7 +13,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 ## Development
 
   * [[ChangeLog|ChangeLog]]
-
+* [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.12.1)
   * [[License|License]]
   * [[Android Development|Android Development]]
   * [[Documentation|Documentation]]
