@@ -35,27 +35,20 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 ## Client/App Development
 
   * [[Android Apps|Android Development]]
+  * [[API|API]]
+  * [[Simple Java API by Maël Auzias](https://github.com/auzias/ibrdtn-api)
 
 ## Development of IBR-DTN daemon
 
-  * [[HOWTO: Cross-Compile IBR-DTN|HOWTO: Cross Compile IBR DTN]]
-  * [[HOWTO: Auto-IP address configuration on OpenWRT|HOWTO: Auto-IP address configuration on OpenWRT]]
-  * [[HOWTO: Visualize the DTN network|HOWTO: Visualize the DTN network]]
-  * [Troubleshooting](/wiki:troubleshooting/)
-  * [Bug report instructions](/wiki:docs/bug-report/)
-  * [FAQ](/wiki:FAQ/)
-
-
-  * [Simple Java API by Maël Auzias](https://github.com/auzias/ibrdtn-api)
-  * [[API|API]
-  * [[Developer Guidelines|Developer Guidelines]]
-
   * [[Build IBR-DTN|Build IBR-DTN]]
   * [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.12.1)
-  * [[Documentation|Documentation]]
+  * [[Developer Guidelines|Developer Guidelines]]
   * [[FAQ|FAQ]]
   * [[License|License]]
   * [[ChangeLog|ChangeLog]]
+  * [[HOWTO: Cross-Compile IBR-DTN|HOWTO: Cross Compile IBR DTN]]
+  * [[HOWTO: Auto-IP address configuration on OpenWRT|HOWTO: Auto-IP address configuration on OpenWRT]]
+  * [[HOWTO: Visualize the DTN network|HOWTO: Visualize the DTN network]]
 
 ## Features
 
