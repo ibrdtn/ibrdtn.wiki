@@ -3,7 +3,7 @@ This implementation of the bundle protocol [RFC5050](http://tools.ietf.org/html/
 The module-based architecture with miscellaneous interfaces, makes it possible to change functionalities like routing or storage of bundle just by inheriting a specific class.
 
 
-  * [[Installation|Installation]]
+  * [[Install IBR-DTN|Install-IBR-DTN]]
   * [[Bug report instructions|Bug report instructions]]
   * [Google+ Profile](https://plus.google.com/116901900295827463926)
 
