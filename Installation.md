@@ -139,7 +139,7 @@ The [beaglebone](http://www.beaglebone.org) as well as the [Raspberry Pi](http:/
 
 ### Raspberry Pi
 
-Using the Raspbian Image provided by the raspberrypi.org website you can follow the steps in section [#Usingthepackagerepository Using the package repository]
+Using the Raspbian Image provided by the raspberrypi.org website you can follow the steps in section [Using the package repository](#using-the-package-repository)
 
 ### BeagleBone
 
