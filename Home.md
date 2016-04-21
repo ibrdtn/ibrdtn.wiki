@@ -5,14 +5,14 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
 ## Software
 
-  * [ChangeLog](/wiki:changelog/)
-  * [Download](/wiki:download/)
-  * [License](/wiki:license/)
-  * [Android Development](/wiki:android-dev/)
-  * [Documentation](/wiki:docs/)
-  * [Bug report instructions](/wiki:docs/bug-report/)
+  * [[ChangeLog|ChangeLog]]
+  * [[Download|Download]]
+  * [[License|License]]
+  * [[Android Development|Android Development]]
+  * [[Documentation|Documentation]]
+  * [[Bug report instructions|Bug report instructions]]
   * [Google+ Profile](https://plus.google.com/116901900295827463926)
-  * [FAQ](/wiki:FAQ/)
+  * [[FAQ|FAQ]]
 
 ## Runs on ...
 
@@ -33,7 +33,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Experimental support for compressed bundle payload
   * [Bundle-in-Bundle](http://tools.ietf.org/html/draft-irtf-dtnrg-bundle-encapsulation-06) support
   * IPv6 support
-  * [Applications](/wiki:toollist/): dtnsend, dtnrecv, dtntrigger, dtnping, dtntracepath, dtninbox, dtnoutbox, dtnstream
+  * [[Applications|Applications]]: dtnsend, dtnrecv, dtntrigger, dtnping, dtntracepath, dtninbox, dtnoutbox, dtnstream
 
   * Convergence Layer
     * TCP/IP convergence layer [http://tools.ietf.org/html/draft-irtf-dtnrg-tcp-clayer-02 draft-irtf-dtnrg-tcp-clayer-02]
@@ -52,15 +52,15 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Storage Modules
     * Memory-based storage
     * Persistent storage in file-system
-    * [http://www.sqlite.org/ SQLite Storage]
+    * [SQLite Storage](http://www.sqlite.org/)
 
 ## Public Node
 
 For participation in the [DTN-Bone](http://www.dtnrg.org/wiki/DtnBone) we setup a special node running our DTN software.
 
-  * Geographic Location: Brunswiek, Germany, OH: [52.27321, 10.52521](http://maps.google.com/?q=52.27321,10.52521)
+  * Geographic Location: Braunschweig, Germany, OH: [52.27321, 10.52521](http://maps.google.com/?q=52.27321,10.52521)
   * Node DNS name or IP address: dtnbucket.ibr.cs.tu-bs.de (134.169.35.178)
-    * Buffalo [http://buffalo.nas-central.org/wiki/HardwarePro Terastation Pro]
+    * Buffalo [Terastation Pro](http://buffalo.nas-central.org/wiki/HardwarePro)
     * Implementation: IBR-DTN 0.12
     * EID: dtn://dtnbucket.ibr.cs.tu-bs.de
     * CL: TCP, UDP
