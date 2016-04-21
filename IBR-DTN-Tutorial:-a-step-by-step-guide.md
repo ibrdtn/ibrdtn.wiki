@@ -1,5 +1,5 @@
 # IBR-DTN Tutorial - a step by step guide
-[[TOC]]
+
 ## Installation
 
 First of all, you have to   [download and install](/wiki:download/) the IBR-DTN software. There are several possibilities to do that, depending on your device.
