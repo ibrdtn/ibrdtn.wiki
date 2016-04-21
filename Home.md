@@ -19,7 +19,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Discovery
   * Fragmentation
   * Routing
-    * [[Routing Handshake Protocol|Routing Handshake Protocol]]
+    * [[Routing Handshake Protocol|Configuration: Routing Handshake Protocol]]
     * Modules
   * Scheduling
   * Storage
