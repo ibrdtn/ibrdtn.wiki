@@ -4,7 +4,7 @@
 
 First of all, you have to   [download and install](/wiki:download/) the IBR-DTN software. There are several possibilities to do that, depending on your device.
 
-== The IBR-DTN daemon ==	
+## The IBR-DTN daemon
 For this tutorial, you will need at least two devices with IBR-DTN installed. Let us assume, you set up IBR-DTN on following hosts:
 		* Desktop PC (`host1`), connected via LAN
 		* Laptop (`host2`), connected wie wireless LAN
