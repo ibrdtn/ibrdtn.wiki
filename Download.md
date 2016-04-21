@@ -4,7 +4,7 @@
 
   * [[Install from source|Install from source]]
   * [Google Play Store](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
-  * [#OpenWRTrepositories Install on OpenWRT]
+  * [Install on OpenWRT](#openwrt-repositories) 
   * [#DebianUbuntuRepository Install on Debian / Ubuntu]
   * [Install on Debian ARM (BeagleBone or Raspberry Pi)](/wiki:platform/debian-arm/)
   * [#MacPortsInstallation Install on MacOS X]
