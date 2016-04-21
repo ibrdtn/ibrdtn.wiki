@@ -2,15 +2,18 @@ This implementation of the bundle protocol [RFC5050](http://tools.ietf.org/html/
 
 The module-based architecture with miscellaneous interfaces, makes it possible to change functionalities like routing or storage of bundle just by inheriting a specific class.
 
-## Software
+
+  * [[Installation|Installation]]
+  * [[Bug report instructions|Bug report instructions]]
+  * [Google+ Profile](https://plus.google.com/116901900295827463926)
+
+## Development
 
   * [[ChangeLog|ChangeLog]]
-  * [[Download|Download]]
+
   * [[License|License]]
   * [[Android Development|Android Development]]
   * [[Documentation|Documentation]]
-  * [[Bug report instructions|Bug report instructions]]
-  * [Google+ Profile](https://plus.google.com/116901900295827463926)
   * [[FAQ|FAQ]]
 
 ## Runs on ...
