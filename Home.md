@@ -6,14 +6,14 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
   * [[Install IBR-DTN|Install-IBR-DTN]]
   * [[Bug report instructions|Bug report instructions]]
-  * [IBR-DTN on Google+](https://plus.google.com/116901900295827463926)
+  * [Google+](https://plus.google.com/116901900295827463926)
   * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
   * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
 
 ## Development
 
   * [[ChangeLog|ChangeLog]]
-* [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.12.1)
+  * [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.12.1)
   * [[License|License]]
   * [[Android Development|Android Development]]
   * [[Documentation|Documentation]]
