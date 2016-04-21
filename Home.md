@@ -33,6 +33,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Scheduling
   * Storage
   * Time Synchronization
+  * [[[dtntrigger documentation|dtntrigger]]
 
 ## Client/App Development
 
