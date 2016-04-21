@@ -2,7 +2,7 @@
 
 The generic datagram convergence layer is a protocol abstraction layer. It implements sequence numbers, flow-control (stop and wait), error correction and neighbor discovery for all non-reliable datagram oriented communication channels.
 
-== Example configuration == 
+## Example configuration
 
 
     # define a UDP channel on eth0 with port 4565
