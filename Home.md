@@ -6,6 +6,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
   * [[Install IBR-DTN|Install-IBR-DTN]]
   * [[IBR-DTN Tutorial: a step by step guide|IBR DTN Tutorial: a step by step guide]]
+  * [[Linux Applications|Applications]]: dtnsend, dtnrecv, dtntrigger, dtnping, dtntracepath, dtninbox, dtnoutbox, dtnstream
 
 ## Help
   * [[Bug report instructions|Bug report instructions]]
@@ -36,7 +37,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
   * [[Android Apps|Android Development]]
   * [[API|API]]
-  * [[Simple Java API by Maël Auzias](https://github.com/auzias/ibrdtn-api)
+  * [Simple Java API by Maël Auzias](https://github.com/auzias/ibrdtn-api)
 
 ## Development of IBR-DTN daemon
 
