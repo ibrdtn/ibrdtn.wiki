@@ -2,7 +2,7 @@
 
 ## Install
   * [Android](#android)
-  * [Install on OpenWRT](#openwrt-repositories) 
+  * [OpenWRT](#openwrt-repositories) 
   * [Debian / Ubuntu](#debian/ubuntu)
   * [MacOS X](#macports)
   * [Gentoo Linux](#gentoo-linux)
