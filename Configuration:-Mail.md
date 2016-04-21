@@ -1,15 +1,10 @@
 # In development: Email Convergence Layer
 
-
-    #!html
-    <div style="color:darkred;font-weight:bold;">This experimental new feature can currently only be found in a <a class="ext-link" style="color:darkred;" href="http://git.ibr.cs.tu-bs.de/?p=ibrdtn.git;a=shortlog;h=refs/heads/gernert/mailcl"><span class="icon">development branch</span></a> of IBR-DTN!</div>
+**This experimental new feature can currently only be found in a [development branch](http://git.ibr.cs.tu-bs.de/?p=ibrdtn.git;a=shortlog;h=refs/heads/gernert/mailcl) of IBR-DTN!**
 
 The Email Convergence Layer (MCL) adds the ability to transmit bundles to other nodes via SMTP/IMAP. This is helpful if two nodes are unable to establish a direct connection via the TCP/UDP convergence layer but are able to communicate with a mail server or if the two nodes are not online at the same time and no third node is available to take care of the transmission. In the following chapter we will show you how you can enable the Email Convergence Layer, what requirements need to be fulfilled and what configurations are available.
 
-A description of the underlying protocol can be found in the following IETF draft:
-
-[http://tools.ietf.org/html/draft-gernert-dtnrg-mailcl-01]
-
+A description of the underlying protocol can be found in the following IETF draft: [draft-gernert-dtnrg-mailcl-01](http://tools.ietf.org/html/draft-gernert-dtnrg-mailcl-01)
 
 ## Requirements
 
