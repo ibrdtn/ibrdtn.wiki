@@ -10,11 +10,14 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
   * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
 
-## Development
+## Client/App Development
+
+  * [[Android Apps|Android Development]]
+
+## Development of IBR-DTN daemon
 
   * [[Build IBR-DTN|Build IBR-DTN]]
   * [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.12.1)
-  * [[Android Development|Android Development]]
   * [[Documentation|Documentation]]
   * [[FAQ|FAQ]]
   * [[License|License]]
