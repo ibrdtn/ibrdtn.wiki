@@ -11,24 +11,19 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
   * Bundle Security Protocol
   * Convergence Layers
-    * [wiki:docs/cl/tcp-udp TCP/UDP]
-    * [wiki:docs/cl/lowpan IEEE 802.15.4 (lowpan)]
-    * [wiki:docs/cl/datagram Datagram-based] (UDP, IEEE 802.15.4)
-    * [wiki:docs/cl/mail Mail (SMTP/IMAP)]
-  * [DHT Name Service](/wiki:docs/dht/)
+    * [[TCP/UDP|Configuration: TCP UDP]]
+    * [[IEEE 802.15.4 (lowpan)|Configuration: IEEE 802.15.4]]
+    * [[Datagram-based (UDP, IEEE 802.15.4)|Configuration: Datagram]]
+    * [[Mail (SMTP/IMAP)|Configuration: Mail]]
+  * [[DHT Name Service|Configuration: DHT]]
   * Discovery
   * Fragmentation
   * Routing
-    * [wiki:docs/routinghandshake Routing Handshake Protocol]
+    * [[Routing Handshake Protocol|Routing Handshake Protocol]]
     * Modules
   * Scheduling
   * Storage
   * Time Synchronization
-
-
-
-
-    
 
 ## Help
   * [[Bug report instructions|Bug report instructions]]
