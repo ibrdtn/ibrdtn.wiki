@@ -5,7 +5,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 ## IBR-DTN
 
   * [[Install IBR-DTN|Install-IBR-DTN]]
-  * [IBR-DTN Tutorial - a step by step guide](/wiki:ibr-dtn-tut/)
+  * [[IBR-DTN Tutorial: a step by step guide|IBR DTN Tutorial: a step by step guide]]
 
 ## Technical Details and Configuration
 
