@@ -1,9 +1,6 @@
-# IBR-DTN Software
-
-## Install
   * [Android](#android)
   * [OpenWRT](#openwrt-repositories) 
-  * [Debian / Ubuntu](#debian/ubuntu)
+  * [Debian / Ubuntu](#debianubuntu)
   * [MacOS X](#macports)
   * [Gentoo Linux](#gentoo-linux)
   * [Windows](#windows)
