@@ -1,9 +1,8 @@
-*
 # IBR-DTN Software
 
-## [Version 1.0.1](/wiki:changelog/)
+## Install
 
-  * [Install from source](/wiki:source/)
+  * [[Install from source|Install from source]]
   * [Google Play Store](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
   * [#OpenWRTrepositories Install on OpenWRT]
   * [#DebianUbuntuRepository Install on Debian / Ubuntu]
