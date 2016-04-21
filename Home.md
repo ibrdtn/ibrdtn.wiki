@@ -8,7 +8,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [[Bug report instructions|Bug report instructions]]
   * [Google+](https://plus.google.com/116901900295827463926)
   * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
-  * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
+  * [Publications](https://www.ibr.cs.tu-bs.de/projects/ibr-dtn/)
 
 ## Client/App Development
 
@@ -22,6 +22,9 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [[FAQ|FAQ]]
   * [[License|License]]
   * [[ChangeLog|ChangeLog]]
+
+## Links
+  * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
 
 ## Features
 
