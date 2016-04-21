@@ -7,6 +7,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [[Install IBR-DTN|Install-IBR-DTN]]
   * [[IBR-DTN Tutorial: a step by step guide|IBR DTN Tutorial: a step by step guide]]
   * [[Linux Applications|Applications]]: dtnsend, dtnrecv, dtntrigger, dtnping, dtntracepath, dtninbox, dtnoutbox, dtnstream
+  * [IBR-DTN on Google Play](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn) and [Client Apps for IBR-DTN on Google Play](https://play.google.com/store/apps/developer?id=IBR,+TU+Braunschweig)
 
 ## Help
   * [[Bug report instructions|Bug report instructions]]
