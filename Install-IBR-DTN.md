@@ -7,9 +7,6 @@
   * [WRTnode packages](#wrtnode-packages)
   * [Debian ARM (BeagleBone or Raspberry Pi)](#debian-arm)
 
-## Special
-  * [[Install from source|Install from source]]
-
 ## Android
 
   * [Google Play Store](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
