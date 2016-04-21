@@ -1,5 +1,4 @@
 # Welcome to the IBR-DTN Project
-[[TOC]]
 This implementation of the bundle protocol [RFC5050](http://tools.ietf.org/html/rfc5050) is designed for embedded systems like the [RouterBoard 532A](http://www.routerboard.com/rb500.html) or [Ubiquiti RouterStation Pro](http://ubnt.com/rspro) and can be used as framework for DTN applications.
 
 The module-based architecture with miscellaneous interfaces, makes it possible to change functionalities like routing or storage of bundle just by inheriting a specific class.
