@@ -31,6 +31,8 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
 ## Features
 
+
+
   * Bundle Protocol ([RFC5050](http://tools.ietf.org/html/rfc5050))
   * Bundle Security Protocol ([RFC6257](http://tools.ietf.org/html/rfc6257))
   * Socket based API
@@ -44,9 +46,9 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Convergence Layer
     * TCP/IP convergence layer [http://tools.ietf.org/html/draft-irtf-dtnrg-tcp-clayer-02 draft-irtf-dtnrg-tcp-clayer-02]
     * TLS extension for TCP convergence layer by Stephen Röttger
-    * UDP/IP convergence layer [http://tools.ietf.org/html/draft-irtf-dtnrg-udp-clayer-00 draft-irtf-dtnrg-udp-clayer-00]
-    * IP neighbor discovery based on [http://tools.ietf.org/html/draft-irtf-dtnrg-ipnd-01 draft-irtf-dtnrg-ipnd-01]
-    * HTTP convergence layer by Robert Heitz ([http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/DT-HTTP.tar Java Servlet])
+    * UDP/IP convergence layer [[draft-irtf-dtnrg-udp-clayer-00](http://tools.ietf.org/html/draft-irtf-dtnrg-udp-clayer-00)]
+    * IP neighbor discovery based on [[draft-irtf-dtnrg-ipnd-01](http://tools.ietf.org/html/draft-irtf-dtnrg-ipnd-01)]
+    * HTTP convergence layer by Robert Heitz ([Java Servlet](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/DT-HTTP.tar))
     * IEEE 802.15.4 LoWPAN convergence layer by Stefan Schmidt
     * Generic datagram convergence layer with IEEE 802.15.4 and UDP support
   * Routing Modules
@@ -75,7 +77,3 @@ For participation in the [DTN-Bone](http://www.dtnrg.org/wiki/DtnBone) we setup 
     * DTN camera 1: dtn://dtnbucket.ibr.cs.tu-bs.de/webcam01
     * DTN camera 2: dtn://dtnbucket.ibr.cs.tu-bs.de/webcam02
     * Send a picture to the cameras and you get a reply with a picture.
-
-
-
-For a complete list of all wiki pages, see TitleIndex.
