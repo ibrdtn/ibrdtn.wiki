@@ -1,18 +1,18 @@
-= !ChangeLog =
+# ChangeLog
 
-== Version 1.0.1 (2015-02-24) ==
+## Version 1.0.1 (2015-02-24)
 
-=== Daemon ===
+### Daemon
 
   * Fix user and file permissions in logrotate configuration file
   * Solve possible ring lock in Prophet routing
 
-=== ibrcommon Library ===
+### ibrcommon Library
 
   * Add support for loading Bloom-filter structures of different sizes
-== Version 1.0.0 (2015-01-04) ==
+## Version 1.0.0 (2015-01-04)
 
-=== Daemon ===
+### Daemon
 
   * Features & Fixes
     * Detect potential duplicates during the bundle reception
@@ -70,13 +70,13 @@
     * Change permissions of bpsec and certs directory on start-up
     * Fix munin bundle stats script
 
-=== Tools ===
+### Tools
 
   * Add configure option to disable dependency on libdaemon, libarchive, and openssl
   * Use libarchive >= 3.0 instead of shell call of 'tar' for dtninbox / dtnoutbox
   * Remove dependency on openssl
 
-=== ibrdtn Library ===
+### ibrdtn Library
 
   * Add template type to call of SDNV::random()
   * Add SDNV::trim() method to limit the absolute sequence-number to 32-bit
@@ -102,7 +102,7 @@
   * Automatically detect support for the bundle security protocol
   * Use MD5Stream class to convert application strings into numbers
 
-=== ibrcommon Library ===
+### ibrcommon Library
 
   * Use CLOCK_BOOTTIME instead of CLOCK_MONOTONIC for MonotonicClock
   * Improved scope handling in vaddress objects
@@ -123,9 +123,9 @@
   * Fix buffer size of HMacStream
   * ibrcommon.h added to reflect the library features
 
-== Version 0.12.1 (2014-05-26) ==
+## Version 0.12.1 (2014-05-26)
 
-=== Daemon ===
+### Daemon
 
   * Load init script defaults before checking if the start-up is disabled
   * Trigger all routing modules to react to initial topology
@@ -133,18 +133,18 @@
   * Add early duplicate check
   * Create a spool directory with write permissions for 'dtnd' in debian install script
 
-=== Tools ===
+### Tools
 
   * Make libarchive >= 3.0 mandatory to build dtninbox / dtnoutbox
 
-=== ibrdtn Library ===
+### ibrdtn Library
 
   * Add zlib flags and libs to fix unittests on recent ubuntu
-  * Fix expiring bundles references in !MemoryBundleSet
-  * Fix copy operator of !MemoryBundleSet
-  * Add unittest to detect copy issues of !BundleSet
+  * Fix expiring bundles references in MemoryBundleSet
+  * Fix copy operator of MemoryBundleSet
+  * Add unittest to detect copy issues of BundleSet
 
-=== ibrcommon Library ===
+### ibrcommon Library
 
   * Fix: absolute path of File if the path begins with a "."
   * Fix: Workaround for missing support of AI_NUMERICSERV on win32
@@ -154,9 +154,9 @@
   * Improved netlink support for versions below 3.2
 
 
-== Version 0.12.0 (2014-03-28) ==
+## Version 0.12.0 (2014-03-28)
 
-=== Daemon ===
+### Daemon
 
   * Windows support with NTService (win32)
   * Persistent bundle-set available with SQLite or disk storage
@@ -186,7 +186,7 @@
   * Fix decreasing delivery predictability values in PRoPHET Routing
   * Fix segfault on shutdown while TCP-CL is connecting
 
-=== Tools ===
+### Tools
 
   * Add destination is group option to dtntracepath
   * Windows support (win32)
@@ -195,7 +195,7 @@
   * dtnoutbox: Read directly from FAT images using libtffs
   * Help text make-over of all tools
 
-=== ibrdtn Library ===
+### ibrdtn Library
 
   * Windows support (win32)
   * Persistent bundle-set support
@@ -212,7 +212,7 @@
   * Fragment serialization restructured
   * Fixed possible bundle loss when using reactive fragmentation
 
-=== ibrcommon Library ===
+### ibrcommon Library
 
   * Windows supported (win32)
   * Performance tweaks
@@ -226,43 +226,43 @@
   * Fix vsocket shutdown
   * Fix handling of root file
 
-== Version 0.10.2 (2013-10-29) ==
+## Version 0.10.2 (2013-10-29)
 
-=== Daemon ===
+### Daemon
 
   * Security: Fix misbehavior while checking PIB
 
-=== ibrdtn Library ===
+### ibrdtn Library
 
-  * Fix segfault in !BundleList caused by bundles with an !AgeBlock
+  * Fix segfault in BundleList caused by bundles with an AgeBlock
   * Security: Fix misbehavior while checking PIB
-  * Security: Fix wrong serialization of the correlator in !MutualSerializer
+  * Security: Fix wrong serialization of the correlator in MutualSerializer
 
-=== ibrcommon Library ===
+### ibrcommon Library
 
   * Fix timing issue in select method for vsockets
   * Added support for libnl 3.2.21
 
-== Version 0.10.1 (2013-09-13) ==
+## Version 0.10.1 (2013-09-13)
 
-=== Daemon ===
+### Daemon
 
   * Fix processing of Prophet Acknowledgement Set
-  * Fix dead-lock in !ConnectionManager
-  * Fix segfault in !ConnectionManager
+  * Fix dead-lock in ConnectionManager
+  * Fix segfault in ConnectionManager
   * Fix segfault when using extended scheduling
-  * Fix possible segfault when using !DatagramConvergenceLayer
-  * Missing getDistinctDestinations() method in !SchedulingBundleIndex implemented
+  * Fix possible segfault when using DatagramConvergenceLayer
+  * Missing getDistinctDestinations() method in SchedulingBundleIndex implemented
   * Improved behavior with bad clocks and time-synchronization
 
-=== ibrdtn Library ===
+### ibrdtn Library
 
   * Use current timestamp as base for expiretime if local clock is bad
   * Consider a clock as bad if the rating is zero
   * Fix testcases for bundle list and bundle set
-  * Implement reference-based comparators for Bundle, BundleID and !MetaBundle
+  * Implement reference-based comparators for Bundle, BundleID and MetaBundle
 
-=== ibrcommon Library ===
+### ibrcommon Library
 
   * Fix "missing bytes" failure in appstreambuf
   * Fix throw() constrain of clientsocket methods
@@ -270,9 +270,9 @@
   * Fix presentation of vaddress via toString()
   * Make command parameter of appstreambuf const
 
-== Version 0.10.0 (2013-07-22) ==
+## Version 0.10.0 (2013-07-22)
 
-=== Tools ===
+### Tools
   * dtnstream improved with flow control and priorities
   * Use new socket abstraction layer of ibrcommon 0.10
   * Added tracking path option (-p) to dtntracepath
@@ -280,11 +280,11 @@
   * Overall improved error handling and fixes
   * Added daemon support to dtntunnel and show throughput on console
 
-=== Daemon ===
+### Daemon
   * Asynchronous purging of bundles
   * Use new socket abstraction layer of ibrcommon 0.10
   * New generic datagram convergence layer with flow-control and error correction
-  * Implemented IEEE 802.15.4 !ConvergenceLayer to work with INGA
+  * Implemented IEEE 802.15.4 ConvergenceLayer to work with INGA
   * Improved CBHE/IPN scheme support
   * Full IPv6 support
   * Change default IPND discovery address to 224.0.0.1/ff02::1
@@ -292,14 +292,14 @@
   * Improved flow control for transmissions
   * Improved time synchronization (DT-NTP)
   * Internet-awareness for static routes and links
-  * Refactoring of the !EventSwitch
+  * Refactoring of the EventSwitch
   * Behavior fixes and improvements for PRoPHET Routing
   * Pro-active fragmentation support added
-  * Support for extended scheduling added (!SchedulingBlock)
+  * Support for extended scheduling added (SchedulingBlock)
   * Notify status reports and custody signals in the API
   * Statistic Logger replaced by API management calls
   * Added support for P2P connections via libwifip2p
-  * Better integration support via !NativeDaemon class
+  * Better integration support via NativeDaemon class
   * Allow more block payload encodings in the API (raw/base64)
   * Added new routing option "none" to disable direct delivery
   * Add "limit_foreign_blocksize" option to default configuration
@@ -307,22 +307,22 @@
   * Build support for Android NDK
   * Overall improved error handling and performance
 
-=== ibrdtn Library ===
+### ibrdtn Library
   * Reset sequence numbers on each timestamp incrementation
   * Use new socket abstraction layer of ibrcommon 0.10
   * New serializer method to check predicted bundle lengths
-  * New !BundleSet class for organizing sets of bundles
+  * New BundleSet class for organizing sets of bundles
   * Redesign of class "Bundle" with iterators to access blocks
   * Administrative Records are no longer parsed automatically
-  * New !TrackingBlock for path tracking of a bundle
+  * New TrackingBlock for path tracking of a bundle
   * Merging of bundle fragments fixed
-  * New !SchedulingBlock for extended priorities added
+  * New SchedulingBlock for extended priorities added
   * Improved stability of the bundle serializer / deserializer
-  * Add statistic interfaces to !StreamConnection / !StreamBuffer
+  * Add statistic interfaces to StreamConnection / StreamBuffer
   * Build support for Android NDK
   * Overall improved error handling and fixes
 
-=== ibrcommon Library ===
+### ibrcommon Library
   * Adaptations for recent compilers
   * Full IPv6 support
   * Restructured socket / address abstraction layer
@@ -334,14 +334,14 @@
   * Added TAG support to the logger
   * Overall improved error handling and fixes
 
-== Version 0.8.0 (2012-06-01) ==
+## Version 0.8.0 (2012-06-01)
 
-=== Tools ===
+### Tools
   * dtnping: New options and stability improved
   * dtntrigger: Group support
   * dtntracepath: use random source endpoint and output refactored
 
-=== Daemon ===
+### Daemon
   * PRoPHET Routing
   * Bittorrent DHT used for EID Lookup through the internet
   * Support for re-active and pro-active fragmentation
@@ -356,21 +356,21 @@
     * Limit lifetime and pre-dated timestamps
     * Fragmentation support
 
-=== ibrdtn Library ===
+### ibrdtn Library
   * Deprecated methods of ibrcommon::BLOB::Reference removed.
-  * Add start/stop flags to !StreamBlock.
+  * Add start/stop flags to StreamBlock.
   * Fragmentation support
 
-=== ibrcommon Library ===
+### ibrcommon Library
   * Base64 decoding / encoding refactored
   * Added lowpanstream
   * Fix for reference pointer assignment operator
   * Extended recvfrom of udpsocket for ipv6
-  * Replaced !SimpleTimer with Timer
+  * Replaced SimpleTimer with Timer
   * netlink 3.0 / 3.2 support
   * RW locking features added
 
-== Version 0.6.5 (2011-11-07) ==
+## Version 0.6.5 (2011-11-07)
 
  * Common fixes
    * Connection down deletes all static routes
@@ -400,7 +400,7 @@
  * New LoWPAN CL architecture - Multiple connections, larger bundles and discovery
  * C++ API: Added method to get the timestamp of a bundle
 
-== Version 0.6.4 (2011-08-18) ==
+## Version 0.6.4 (2011-08-18)
 
   * New features
     * MacOS X support
@@ -427,11 +427,11 @@
     * Retransmission Module: Exponential back-off fix  
     * Now a transfer is aborted if the node is gone
 
-== Version 0.6.3 (2011-07-04) ==
+## Version 0.6.3 (2011-07-04)
 
   * Fix: fd leak on connection termination
 
-== Version 0.6.2 (2011-06-24) ==
+## Version 0.6.2 (2011-06-24)
 
   * New features
     * Experimental support for compressed bundle payload
@@ -458,14 +458,14 @@
     * sometimes dtnsend do not return
     * Fix for threading in ibrcommon (Thanks to Ke Meng)
 
-== Version 0.6.1 (2011-03-30) ==
+## Version 0.6.1 (2011-03-30)
 
  * use libdaemon to daemonize on debian
  * new tool: dtnstream... stream data across a DTN!
  * handle interface up/down or address change by dynamic bind on addresses
  * Fix: requeue bundles in transit
 
-== Version 0.6 (2011-03-10) ==
+## Version 0.6 (2011-03-10)
 
  * Major changes:
    * Bundle Security Protocol
@@ -483,12 +483,12 @@
    * DTN2 compatibility fix for discovery
    * Bind on any interface is possible now
 
-== Version 0.4.4 (2010-11-29) ==
+## Version 0.4.4 (2010-11-29)
 
   * AgeBlock support and bundle age tracking (similar to draft-irtf-dtnrg-bundle-age-block-01, but with seconds instead of microseconds as implemented by Calvin Ardi)
   * Bugfix for spontaneous broken filedescriptors
 
-== Version 0.4.3 (2010-11-12) ==
+## Version 0.4.3 (2010-11-12)
 
   * Use Netlink Library for interface to address resolving (libnl is required now)
   * Epidemic routing improved
@@ -507,33 +507,33 @@
   * Improved flow control and error correction in epidemic routing
   * Discovery timeout is configurable now (discovery_timeout)
 
-== Version 0.4.2 (2010-08-20) ==
+## Version 0.4.2 (2010-08-20)
 
   * Fixes for compiling with older/more strict compilers
   * Added IEEE 802.15.4 LoWPAN support in ibrcommon (by Stefan Schmidt)
   * Added IEEE 802.15.4 LoWPAN convergence layer (by Stefan Schmidt)
   * Fixed bug: not sending discovery, when the local clock is before the year 2000
 
-== Version 0.4.1 (2010-08-04) ==
+## Version 0.4.1 (2010-08-04)
 
   * Bugfix: Reading block type fails with some values
   * Autoconf build configuration improved
   * OpenSSL library is now optional (use --with-openssl to enable it)
   * SQLiteBundleStorage added (experimental, use --with-sqlite to enable it)
 
-== Version 0.4.0 (2010-07-30) ==
+## Version 0.4.0 (2010-07-30)
 
 In this release the whole code has been rewritten. The previous release package has been splitted into four single packages. Two of them are libraries providing common features (ibrcommon) and specialised classes for building and working with DTNs (ibrdtn). The package ibrdtnd contains the DTN daemon and some standard applications are contained in tools.
 
-== Version 0.1.2 (2010-03-05) ==
+## Version 0.1.2 (2010-03-05)
 
 Minor GCC 4.4 patch and missing LICENSE file added.
 
-== Version 0.1.1 (2009-09-23) ==
+## Version 0.1.1 (2009-09-23)
 
 This is a bugfix release. The used protocol version is still 0x06 as the DTN2 reference implementation version 2.6.
 
-== Version 0.1 (2009-03-25) ==
+## Version 0.1 (2009-03-25)
 
 This is the first public release of the IBR-DTN implementation. It's still a experimental version and probably full of bugs.
 
