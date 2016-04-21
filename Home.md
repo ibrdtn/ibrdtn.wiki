@@ -20,19 +20,9 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [[License|License]]
   * [[ChangeLog|ChangeLog]]
 
-## Runs on ...
-
-  * [Debian](http://www.debian.org/)
-  * [Ubuntu](http://www.ubuntu.com/)
-  * [MacOS X](http://www.apple.com/de/osx/)
-  * [Raspberry Pi](http://www.raspberrypi.org/)
-  * [BeagleBone](http://beagleboard.org/bone)
-  * [Android](http://www.android.com/)
-
 ## Features
 
-
-
+  * Runs on Debian, Ubuntu, Android, MacOS X, Raspberry Pi, BeagleBone
   * Bundle Protocol ([RFC5050](http://tools.ietf.org/html/rfc5050))
   * Bundle Security Protocol ([RFC6257](http://tools.ietf.org/html/rfc6257))
   * Socket based API
@@ -42,7 +32,6 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [Bundle-in-Bundle](http://tools.ietf.org/html/draft-irtf-dtnrg-bundle-encapsulation-06) support
   * IPv6 support
   * [[Applications|Applications]]: dtnsend, dtnrecv, dtntrigger, dtnping, dtntracepath, dtninbox, dtnoutbox, dtnstream
-
   * Convergence Layer
     * TCP/IP convergence layer [http://tools.ietf.org/html/draft-irtf-dtnrg-tcp-clayer-02 draft-irtf-dtnrg-tcp-clayer-02]
     * TLS extension for TCP convergence layer by Stephen Röttger
