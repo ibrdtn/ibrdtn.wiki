@@ -1,16 +1,21 @@
 # IBR-DTN Software
 
 ## Install
-
-  * [[Install from source|Install from source]]
-  * [Google Play Store](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
+  * [Android](#android)
   * [Install on OpenWRT](#openwrt-repositories) 
-  * [#DebianUbuntuRepository Install on Debian / Ubuntu]
+  * [Debian / Ubuntu](#debian/ubuntu)
+  * [MacOS X](#macports)
+  * [Gentoo Linux](#gentoo-linux)
+  * [Windows](#windows)
+  * [WRTnode packages](#wrtnode-packages)
+
+## Special
+  * [[Install from source|Install from source]]
   * [Install on Debian ARM (BeagleBone or Raspberry Pi)](/wiki:platform/debian-arm/)
-  * [#MacPortsInstallation Install on MacOS X]
-  * [#GentooLinuxInstallation Install on Gentoo Linux]
-  * [#WindowsInstallation Install on Windows]
-  * [#WRTNodePackages WRTnode packages]
+
+## Android
+
+  * [Google Play Store](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
 
 ## Required libraries
 
@@ -66,7 +71,7 @@ Then call "opkg update" and "opkg install ibrdtnd" and the daemon gets installed
   * [Attitude Adjustment 12.09, Architecture: x86](http://jenkins.ibr.cs.tu-bs.de/download/openwrt/repository/attitude_adjustment/x86/packages)
   * [Attitude Adjustment 12.09, Architecture: ar71xx](http://jenkins.ibr.cs.tu-bs.de/download/openwrt/repository/attitude_adjustment/ar71xx/packages)
 
-## Debian/Ubuntu Repository
+## Debian/Ubuntu
 
 To provide different packages for several distributions, we are using opensuse.org build service. Thus, the first thing you need to do is open the [list of repositories](http://download.opensuse.org/repositories/home:/j_morgenroth/) and pickup the right one for your distribution. As next you should add the corresponding PGP key to your apt keyring. 
 
@@ -89,7 +94,7 @@ Install IBR-DTN:
 
     sudo apt-get install ibrdtnd ibrdtn-tools
 
-## MacPorts Installation
+## MacPorts
 
 To install IBR-DTN on a Mac you need to install [macports](http://www.macports.org/) first. As long as the recipes for IBR-DTN are not included in the official repository, some manual work is to do.
 
@@ -114,11 +119,11 @@ If you feel adventurous you can try the Macports nightly repository, by using th
      rsync://macports.ibr.cs.tu-bs.de/ibrdtn-nightly/
 Disclaimer: The nightly macports are generated from the GIT automatically, so expect IBR-DTN as well as the ports to be broken at any time.
 
-## Gentoo Linux Installation
+## Gentoo Linux
 
 On [github](http://github.com/) a third-party portage overlay for Gentoo Linux is available. Visit the [project page](https://github.com/mittwinter/gentoo-overlay-ibrdtn) and follow the instructions to install IBR-DTN.
 
-## Windows Installation
+## Windows
 
 The installation in Windows is done using an installer. It allows to install the daemon as service and provides the DTN tools as shell commands.
 
