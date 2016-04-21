@@ -7,6 +7,13 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [[Install IBR-DTN|Install-IBR-DTN]]
   * [[IBR-DTN Tutorial: a step by step guide|IBR DTN Tutorial: a step by step guide]]
 
+## Help
+  * [[Bug report instructions|Bug report instructions]]
+  * [Google+](https://plus.google.com/116901900295827463926)
+  * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
+  * [Publications](https://www.ibr.cs.tu-bs.de/projects/ibr-dtn/)
+  * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
+
 ## Technical Details and Configuration
 
   * Bundle Security Protocol
@@ -24,12 +31,6 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Scheduling
   * Storage
   * Time Synchronization
-
-## Help
-  * [[Bug report instructions|Bug report instructions]]
-  * [Google+](https://plus.google.com/116901900295827463926)
-  * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
-  * [Publications](https://www.ibr.cs.tu-bs.de/projects/ibr-dtn/)
 
 ## Client/App Development
 
@@ -55,9 +56,6 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [[FAQ|FAQ]]
   * [[License|License]]
   * [[ChangeLog|ChangeLog]]
-
-## Links
-  * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
 
 ## Features
 
