@@ -1,5 +1,3 @@
-# Install from source
-
 The IBR-DTN Daemon and Tools are depending on the libraries ibrdtn and ibrcommon (both provided on this page). The common way would be to compile all packages with the combination of "./configure", "make" and "make install". If you respect the right order, which is ibrcommon, ibrdtn and then ibrdtnd or ibrdtn-tools, the build process should work fine.
 
   * [ibrcommon-1.0.1.tar.gz](https://www.ibr.cs.tu-bs.de/projects/ibr-dtn/releases/ibrcommon-1.0.1.tar.gz)
