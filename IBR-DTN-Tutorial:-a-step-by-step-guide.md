@@ -134,7 +134,7 @@ If you want to use `dtninbox` together with `dtnsend` instad of `dtnoutbox`, sim
 
 ## Shell Scripting
 
-The tool dtntrigger allows to execute a script for each incoming bundle. An example usage is documented [here](/wiki:docs/dtntrigger/).
+The tool dtntrigger allows to execute a script for each incoming bundle. An example usage is documented [[here|dtntrigger]].
 
 ## terminate the daemon
 
