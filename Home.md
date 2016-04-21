@@ -2,10 +2,13 @@ This implementation of the bundle protocol [RFC5050](http://tools.ietf.org/html/
 
 The module-based architecture with miscellaneous interfaces, makes it possible to change functionalities like routing or storage of bundle just by inheriting a specific class.
 
+## IBR-DTN
 
   * [[Install IBR-DTN|Install-IBR-DTN]]
   * [[Bug report instructions|Bug report instructions]]
-  * [Google+ Profile](https://plus.google.com/116901900295827463926)
+  * [IBR-DTN on Google+](https://plus.google.com/116901900295827463926)
+  * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
+  * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
 
 ## Development
 
@@ -72,13 +75,6 @@ For participation in the [DTN-Bone](http://www.dtnrg.org/wiki/DtnBone) we setup 
     * DTN camera 2: dtn://dtnbucket.ibr.cs.tu-bs.de/webcam02
     * Send a picture to the cameras and you get a reply with a picture.
 
-## Starting Points
-
-  * [Download](/wiki:download/)
-  * [Documentation](/wiki:docs/)
-  * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
-  * [IBR-DTN on Google+](https://plus.google.com/116901900295827463926)
-  * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/wiki)
 
 
 For a complete list of all wiki pages, see TitleIndex.
