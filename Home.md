@@ -35,7 +35,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * Time Synchronization
   * [[dtntrigger documentation|dtntrigger]]
 
-## Client/App Development
+## Development of Clients/Apps
 
   * [[Android Apps|Android Development]]
   * [[API|API]]
