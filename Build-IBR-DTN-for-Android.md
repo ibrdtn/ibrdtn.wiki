@@ -1,5 +1,5 @@
    1. Install Android NDK:
-      Get latest version of official Android NDK Version (Tested version: 8e)
+      Get latest version of official Android NDK Version (Tested version: 10e)
       from http://developer.android.com/tools/sdk/ndk/index.html ,
       For old versions see http://stackoverflow.com/questions/6849981/where-do-i-find-old-versions-of-ndk
 
