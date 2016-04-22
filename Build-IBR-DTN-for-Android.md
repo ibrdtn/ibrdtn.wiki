@@ -1,11 +1,10 @@
    1. Install Android NDK:
       Get latest version of official Android NDK Version (Tested version: 10e)
       from http://developer.android.com/tools/sdk/ndk/index.html ,
-      For old versions see http://stackoverflow.com/questions/6849981/where-do-i-find-old-versions-of-ndk
-
+      For old versions see http://stackoverflow.com/questions/6849981/where-do-i-find-old-versions-of-ndk  
       (For Windows, Cygwin is required)
 
-   2. Add the root directory of the unpacked Android NDK to your PATH variable (http://wiki.ubuntuusers.de/Umgebungsvariable)
+   2. Add the root directory of the unpacked Android NDK to your [PATH variable](http://wiki.ubuntuusers.de/Umgebungsvariable)
  
    3. Install git, swig, flex, and bison from your package manager: ``apt-get install git swig flex bison``
 
