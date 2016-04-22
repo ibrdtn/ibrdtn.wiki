@@ -2,15 +2,15 @@
 
 [[Image(ibr-market.png, 175px, align=right)]]
 
-  * Get IBR-DTN using Google Play: [IBR Apps in Google Play](https://play.google.com/store/search?q=pub:IBR,+TU+Braunschweig).
-  * To create DTN aware applications, an API library is provided to talk to IBR-DTN. The library source is available in the GIT repository [https://github.com/ibrdtn/ibrdtn/tree/master/android/ibrdtn-api] and a binary [jar file is available for download](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-ibrdtn-api-release/lastSuccessfulBuild/artifact/android/ibrdtn-api/bin/android-ibrdtn-api.jar).
-  * GIT repository with the source of all apps is available here: https://github.com/ibrdtn/ibrdtn/tree/master/android 
+  * Install [IBR-DTN from Google Play](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn) and then possible [client apps for IBR-DTN from Google Play](https://play.google.com/store/apps/developer?id=IBR,+TU+Braunschweig)
+  * To create DTN aware applications, an API library is provided to talk to IBR-DTN. The library source is available in the GIT repository [https://github.com/ibrdtn/ibrdtn-android-library](ibrdtn-android-library) and a binary [jar file is available for download](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-ibrdtn-api-release/lastSuccessfulBuild/artifact/android/ibrdtn-api/bin/android-ibrdtn-api.jar).
+  * GIT repositories of the clients apps are organized in our Github organization: https://github.com/ibrdtn
   * [JavaDoc of the IBR-DTN for Android API](http://www.ibr.cs.tu-bs.de/trac/ibr-dtn/chrome/site/android/api/doc/index.html)
   * APK archives of available apps:
-    * [https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-ibrdtn-release/lastSuccessfulBuild/artifact/android/ibrdtn/bin/ibrdtn-release.apk IBR-DTN Services]
-    * [https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-whisper-release/lastSuccessfulBuild/artifact/android/Whisper/bin/whisper-release.apk Whisper]
-    * [https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-talkie-release/lastSuccessfulBuild/artifact/android/Talkie/bin/talkie-release.apk Talkie]
-    * [https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-sharebox-release/lastSuccessfulBuild/artifact/android/ShareBox/bin/sharebox-release.apk ShareBox]
+    * [IBR-DTN Services](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-ibrdtn-release/lastSuccessfulBuild/artifact/android/ibrdtn/bin/ibrdtn-release.apk)
+    * [Whisper](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-whisper-release/lastSuccessfulBuild/artifact/android/Whisper/bin/whisper-release.apk)
+    * [Talkie](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-talkie-release/lastSuccessfulBuild/artifact/android/Talkie/bin/talkie-release.apk)
+    * [ShareBox](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-sharebox-release/lastSuccessfulBuild/artifact/android/ShareBox/bin/sharebox-release.apk)
   * [Google+ Beta Community](https://plus.google.com/communities/114246100407002740200)
 
 ## Permission to use the DTN service
