@@ -59,4 +59,4 @@ Bundles with routing requests or responses are directed to dtn://eid-of-the-node
 
 ### Sequence Diagram
 
-[[Image(handshake-protocol.png)]]
+![Sequence Diagram](https://raw.githubusercontent.com/ibrdtn/ibrdtn/master/docs/handshake-protocol.png "Logo Title Text 1")
