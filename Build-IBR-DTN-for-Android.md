@@ -7,7 +7,7 @@
 
    2. Add the root directory of the unpacked Android NDK to your PATH variable (http://wiki.ubuntuusers.de/Umgebungsvariable)
  
-   3. Install git, swig, flex, and bison from your package manager: apt-get install git swig flex bison
+   3. Install git, swig, flex, and bison from your package manager: ``apt-get install git swig flex bison``
 
    4. Build native code with ``build.sh`` in ``ibrdtn/android/app/src/main/jni/``
 
