@@ -65,7 +65,7 @@ To register to one or more of these intents use an IntentReceiver as shown in th
 
 ## Example Application
 
-An example app using the DTN service for Android is provided in the [GIT repository](https://github.com/ibrdtn/ibrdtn/tree/master/android/DTNExampleApp).
+An example app using the DTN service for Android is provided in the [GIT repository](https://github.com/ibrdtn/ibrdtn-android-library/tree/master/library.example).
 
 ## Work with the emulator
 
