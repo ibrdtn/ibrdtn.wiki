@@ -9,7 +9,9 @@
  
    3. Install git, swig, flex, and bison from your package manager: apt-get install git swig flex bison
 
-   4. Run build.sh in ``ibrdtn/android/app/src/main/jni/``
+   4. Build native code with ``build.sh`` in ``ibrdtn/android/app/src/main/jni/``
+
+   5. Build Java code with ``./gradlew build`` in ``ibrdtn/android/``
 
 
 ## FAQ
