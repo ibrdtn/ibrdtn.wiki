@@ -9,7 +9,7 @@
 
 ## Android
 
-  * [Google Play Store](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
+  * [IBR-DTN on Google Play](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn)
   * [Client Apps for IBR-DTN on Google Play](https://play.google.com/store/apps/developer?id=IBR,+TU+Braunschweig)
 
 ## Required libraries
