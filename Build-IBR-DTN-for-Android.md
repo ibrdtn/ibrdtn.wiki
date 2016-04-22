@@ -31,8 +31,9 @@
 ## Implementation details
 
    * Libraries are cloned from:
-     nl-3: https://github.com/dschuermann/libnl
-     openssl: https://github.com/guardianproject/openssl-android
+     nl-3: https://github.com/ibrdtn/libnl-3-android
+     openssl: https://github.com/ibrdtn/openssl-android
+     androgenizer: http://cgit.collabora.com/git/android/androgenizer.git
 
    *  libssl, libcrypto (OpenSSL) are compiled as a shared libraries, but it could be possible to use Android's included OpenSSL.
       Unfortunatly every Android version has a different version of OpenSSL bundled and those versions are possibly crippled or deprecated.
