@@ -45,12 +45,12 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 
   * [[Build IBR-DTN|Build IBR-DTN]]
   * [[Build IBR-DTN for Android|Build IBR-DTN for Android]]
+  * [[Cross-Compile IBR-DTN for embedded systems|HOWTO: Cross Compile IBR DTN]]
   * [Doxygen documentation](http://www.ibr.cs.tu-bs.de/projects/ibr-dtn/doxygen/0.12.1)
   * [[Developer Guidelines|Developer Guidelines]]
   * [[FAQ|FAQ]]
   * [[License|License]]
   * [[ChangeLog|ChangeLog]]
-  * [[HOWTO: Cross-Compile IBR-DTN|HOWTO: Cross Compile IBR DTN]]
   * [[HOWTO: Auto-IP address configuration on OpenWRT|HOWTO: Auto-IP address configuration on OpenWRT]]
   * [[HOWTO: Visualize the DTN network|HOWTO: Visualize the DTN network]]
 
