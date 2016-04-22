@@ -16,7 +16,7 @@ TODO: fix image [[Image(ibr-market.png, 175px, align=right)]]
 In order to use the DTN service to register or send/receive bundles you need to request the permission for this in your AndroidManifest.xml.
 
 
-        <uses-permission android:name="de.tubs.ibr.dtn.permission.DTN_COMMUNICATION"/>
+    <uses-permission android:name="de.tubs.ibr.dtn.permission.DTN_COMMUNICATION"/>
 
 ## Listed in the DTN apps
 
