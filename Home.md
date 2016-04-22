@@ -38,7 +38,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
 ## Development of Clients/Apps
 
   * [[Android Apps|Android Development]]
-  * [[API|API]]
+  * [[Desktop Clients API|API]]
   * [Simple Java API by Maël Auzias](https://github.com/auzias/ibrdtn-api)
 
 ## Development of IBR-DTN daemon
