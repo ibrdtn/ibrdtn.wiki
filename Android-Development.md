@@ -1,6 +1,4 @@
-# Android Development
-
-[[Image(ibr-market.png, 175px, align=right)]]
+TODO: fix image [[Image(ibr-market.png, 175px, align=right)]]
 
   * Install [IBR-DTN from Google Play](https://play.google.com/store/apps/details?id=de.tubs.ibr.dtn) and then [client apps for IBR-DTN from Google Play](https://play.google.com/store/apps/developer?id=IBR,+TU+Braunschweig)
   * To create DTN aware applications, an API library is provided to talk to IBR-DTN. The library source is available in the GIT repository [ibrdtn-android-library](https://github.com/ibrdtn/ibrdtn-android-library) and a binary [jar file is available for download](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-ibrdtn-api-release/lastSuccessfulBuild/artifact/android/ibrdtn-api/bin/android-ibrdtn-api.jar).
