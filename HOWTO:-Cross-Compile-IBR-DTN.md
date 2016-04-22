@@ -1,4 +1,3 @@
-# HOWTO: Cross-Compile IBR-DTN
 Since IBR-DTN is designed to run on embedded systems, it suggests itself providing help how to cross-compile IBR-DTN. This how-to is partly adapted from [here](https://wiki.ubuntu.com/ARM/RootfsFromScratch/QemuDebootstrap). Therefore, this tutorial uses Ubuntu-Linux as the host operating system.
 
 The first thing you need to do is installing the package `ubuntu-dev-tools`. This package provides a wrapper for `debootstrap`. Set up the root system:
@@ -10,11 +9,12 @@ The first thing you need to do is installing the package `ubuntu-dev-tools`. Thi
 
 Replace `[archtitecture]` by your desired architecture, for example
 
-|| `armel` || ARM, little endian ||
-|| `armhf` || ARM, hard float ||
-|| `armeb` || ARM, big endian ||
-|| `powerpc` || PowerPC ||
-|| ... || ||
+| `armel` | ARM, little endian |
+|-------|----------|
+| `armhf` | ARM, hard float |
+| `armeb` | ARM, big endian |
+| `powerpc` | PowerPC |
+| ... | |
 
 Substitute `[release]` by the Debian- oder Ubuntu-relase you want to set up, e.g.
 `quantal`, `precise`, or `oneiric` for Ubuntu; `squeeze` or `lenny` for Debian.
@@ -30,4 +30,4 @@ for example
 
     schroot -c precise-armel-source
 
-In this environment, you can [compile](/wiki:source/) IBR-DTN easily. *Beware*: This will take long!
+In this environment, you can [[compile|Build IBR DTN]] IBR-DTN easily. *Beware*: This will take long!
