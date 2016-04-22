@@ -30,9 +30,9 @@
 
 ## Implementation details
 
-   * Libraries are cloned from:
-     nl-3: https://github.com/ibrdtn/libnl-3-android
-     openssl: https://github.com/ibrdtn/openssl-android
+   * Libraries are cloned from:  
+     nl-3: https://github.com/ibrdtn/libnl-3-android  
+     openssl: https://github.com/ibrdtn/openssl-android  
      androgenizer: http://cgit.collabora.com/git/android/androgenizer.git
 
    *  libssl, libcrypto (OpenSSL) are compiled as a shared libraries, but it could be possible to use Android's included OpenSSL.
@@ -46,10 +46,10 @@
      Because ibrcommon and ibrdtn share subdirs named the same (e.g. data), we have to prefix those subdir static libs
      to avoid conflicts when compiling with ndk-build
 
-   * Changes to C++ sources:
-     ibrcommon/ibrcommon/data/File.cpp
-     ibrcommon/ibrcommon/thread/Thread.cpp
-     (pthread_attr_setinheritsched not implemented in Android, see https://groups.google.com/forum/?fromgroups=#!topic/android-porting/--xz_KlGZXk
+   * Changes to C++ sources:  
+     ibrcommon/ibrcommon/data/File.cpp  
+     ibrcommon/ibrcommon/thread/Thread.cpp  
+     (pthread_attr_setinheritsched not implemented in Android, see https://groups.google.com/forum/?fromgroups=#!topic/android-porting/--xz_KlGZXk  
       PAGE_SIZE not defined in Android: http://stackoverflow.com/questions/11444169/error-while-compiling-boost-in-android)
 
 
