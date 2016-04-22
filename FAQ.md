@@ -31,7 +31,8 @@ On the second (and all others) these options are required:
     time_reference = no
     time_synchronize = yes
 
-Alternative answer:
+#### Alternative answer
+
 Be sure the clocks on both systems are in sync, otherwise the deamon will reject the bundles. 
 If, for whatever reason, it is not possible to synchronize the clocks, here are two solutions:
  * Use the option `--badclock` to assume a badclock and use AgeBlock. Start the daemon like this: `user@host1:~$ dtnd -i eth0 --badclock`
