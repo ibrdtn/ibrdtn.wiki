@@ -5,7 +5,7 @@
  * If you found a dead-lock, a stack trace of the locked state is very helpful. To generate that follow the instruction in section "Stack traces".
  * If you found a crash situation, a stack trace of the crash is very helpful. To generate that follow the instruction in section "Stack traces".
 
-Bug reports or mad behavior should reported to our mailing-list: ibr-dtn@ibr.cs.tu-bs.de.
+Bug reports or mad behavior should reported on [Github's Issue tracker](https://github.com/ibrdtn/ibrdtn/issues).
 
 ## Daemon version
 
