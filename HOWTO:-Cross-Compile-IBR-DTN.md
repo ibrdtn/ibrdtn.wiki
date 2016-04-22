@@ -9,8 +9,9 @@ The first thing you need to do is installing the package `ubuntu-dev-tools`. Thi
 
 Replace `[archtitecture]` by your desired architecture, for example
 
-| `armel` | ARM, little endian |
+| arch  | desc |
 |-------|----------|
+| `armel` | ARM, little endian |
 | `armhf` | ARM, hard float |
 | `armeb` | ARM, big endian |
 | `powerpc` | PowerPC |
