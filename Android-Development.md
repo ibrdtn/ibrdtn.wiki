@@ -5,7 +5,7 @@
 
 ```groovy
 dependencies {
-    compile 'de.tubs.ibr.dtn:library:1.1.1'
+    compile 'de.tubs.ibr.dtn:library:1.1.2'
 }
 ```
   * Alternative: A binary [jar file is available for download](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/android-ibrdtn-api-release/lastSuccessfulBuild/artifact/android/ibrdtn-api/bin/android-ibrdtn-api.jar).
