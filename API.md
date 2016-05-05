@@ -24,7 +24,7 @@ The protocol is based on plain text. That makes it easy to test with tools like 
 
 ## DTN Application API
 
-The API for DTN Applications is described in the [API latex document](https://github.com/ibrdtn/ibrdtn/blob/master/ibrdtn/daemon/doc/api.tex) as part of the distribution package. For those who can not find it a [attachment:api.pdf precompiled version] is attached to this page.
+The API for DTN Applications is described in the [API latex document](https://github.com/ibrdtn/ibrdtn/blob/master/ibrdtn/daemon/doc/api.tex) as part of the distribution package. For those who can not find it a [precompiled version](https://www.ibr.cs.tu-bs.de/projects/ibr-dtn/apidoc/0.12/api.pdf) is available.
 
 ## Management API
 
