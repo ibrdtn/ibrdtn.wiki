@@ -122,7 +122,7 @@ On [github](http://github.com/) a third-party portage overlay for Gentoo Linux i
 
 The installation in Windows is done using an installer. It allows to install the daemon as service and provides the DTN tools as shell commands.
 
-* [IBR-DTN 1.0 Installer for Windows](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/ibrdtn-win32-release/lastSuccessfulBuild/artifact/ibrdtn-win32/ibrdtn-installer-1.0.0.exe)
+* [IBR-DTN 1.0 Installer for Windows](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/ibrdtn-win32-release/)
 
 ## WRTNode Packages
 The OpenWRT repository for the WRTNode (http://wrtnode.com) does not yet contain the IBR-DTN packages. This can easily be rectified by building your own OpenWRT, or just download this archive
