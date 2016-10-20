@@ -104,9 +104,9 @@ If you like to work with the bleeding edge of the source code then you can check
 Install all required packages using apt-get.
 
 
-    sudo apt-get install devscripts build-essential cdbs pkg-config debhelper autotools-dev libnl-3-dev \
-     libnl-genl-3-dev libnl-route-3-dev libnl-nf-3-dev libnl-cli-3-dev libssl-dev libssl-dev zlib1g-dev \
-     libsqlite3-dev libcurl4-openssl-dev libdaemon-dev libvmime-dev libarchive-dev
+    sudo apt-get install devscripts build-essential libtool cdbs pkg-config debhelper autotools-dev \
+     libnl-3-dev libnl-genl-3-dev libnl-route-3-dev libnl-nf-3-dev libnl-cli-3-dev libssl-dev libssl-dev \
+     zlib1g-dev libsqlite3-dev libcurl4-openssl-dev libdaemon-dev libvmime-dev libarchive-dev
 
 Download all archives (ibrcommon, ibrdtn, ibrdtnd, ibrdtn-tools) to a build folder and extract them. Then change into each source folder and build the package using this command.
 
