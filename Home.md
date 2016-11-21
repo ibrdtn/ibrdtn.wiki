@@ -14,6 +14,7 @@ The module-based architecture with miscellaneous interfaces, makes it possible t
   * [Google+](https://plus.google.com/116901900295827463926)
   * [Mailing list](https://mail.ibr.cs.tu-bs.de/mailman/listinfo/ibr-dtn)
   * [Publications](https://www.ibr.cs.tu-bs.de/projects/ibr-dtn/)
+  * [Dissertation: Event-driven Software-Architecture for Delay- and Disruption-Tolerant Networking](http://www.digibib.tu-bs.de/?docid=00061364)
   * [Delay Tolerant Networking Research Group](http://www.dtnrg.org/)
 
 ## Technical Details and Configuration
