@@ -5,7 +5,6 @@
   * [Gentoo Linux](#gentoo-linux)
   * [Windows](#windows)
   * [WRTnode packages](#wrtnode-packages)
-  * [Debian ARM (BeagleBone or Raspberry Pi)](#debian-arm)
 
 ## Android
 
@@ -122,69 +121,15 @@ On [github](http://github.com/) a third-party portage overlay for Gentoo Linux i
 
 The installation in Windows is done using an installer. It allows to install the daemon as service and provides the DTN tools as shell commands.
 
-* [IBR-DTN 1.0 Installer for Windows](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/ibrdtn-win32-release/)
+* ~[IBR-DTN 1.0 Installer for Windows](https://jenkins.ibr.cs.tu-bs.de/jenkins/job/ibrdtn-win32-release/)~ _Download is no longer available_
 
 ## WRTNode Packages
+
 The OpenWRT repository for the WRTNode (http://wrtnode.com) does not yet contain the IBR-DTN packages. This can easily be rectified by building your own OpenWRT, or just download this archive
 
 https://www.ibr.cs.tu-bs.de/users/schildt/wrtnode.tar.bz2
 
 and install all .ipk packages on the node. These packages work with the factory image already preinstalled when your WRTNode is delivered (as of Sept. 19th ours are based on BARRIER BREAKER (Bleeding Edge, r41508)
-
-## Debian ARM
-
-The [beaglebone](http://www.beaglebone.org) as well as the [Raspberry Pi](http://www.raspberrypi.org/) are  embedded platforms running an ARM CPU (armel/armhf).
-
-### Raspberry Pi
-
-Using the Raspbian Image provided by the raspberrypi.org website you can follow the steps in section [Using the package repository](#using-the-package-repository)
-
-### BeagleBone
-
-A BeagleBone uses a "720MHz super-scalar ARM Cortex-A8 (armv7a)" processor and comes with 256 MB of RAM. The full details can be seen at the abovementioned link.
-
-When the board is running Debian, the installation of IBR-DTN is quite easy. Assuming the [Debian Demo image](http://elinux.org/BeagleBoardDebian#Demo_Image) is used, only a few steps are missing :)
-
-
-## Using the package repository
-
-Caution: *all* the following command require root privileges.
-
-
-### Adding the repositories
-
-You can use our ARM hardfloat Debian repositories to get the latest packages of IBR-DTN. Just add a line to `/etc/apt/sources.list`:
-
-    deb http://jenkins.ibr.cs.tu-bs.de/download/debian/ wheezy-unstable main
-
-If you want to feel safe, you might want to use:
-
-    deb http://jenkins.ibr.cs.tu-bs.de/download/debian/ wheezy main
-
-In both cases, make sure *not* to delete the existing entries from the file!
-
-
-### Installing the software
-
-In order to be able to install the software, you have to execute this:
-
-    wget -O - http://jenkins.ibr.cs.tu-bs.de/download/repository.gpg.key | apt-key add -
-to add the [GPG](http://www.gnupg.org) keys.
-
-After this step, you can use
-
-    apt-get update
-to update the package lists.
-
-
-    apt-get install ibrdtnd ibrdtn-tools
-should bring you the DTN daemon as well as tools like `dtnsend`, `dtnrecv`, ...
-
-You can use
-
-    apt-cache search ibrdtn
-to see the full list of packets.
-
 
 ### Running the software
 
