@@ -4,7 +4,7 @@ Here is a list of the tools included in the IBR-DTN suite, with a brief function
 
 | *command* | *function description* | *usage example* |
 |:----------|:-------|:-----|
-| `dtnconvert` | creates bundles in standard output | `cat content | dtnconvert -c -s dtn://host1/echo` |
+| `dtnconvert` | creates bundles in standard output | `cat content \| dtnconvert -c -s dtn://host1/echo` |
 | `dtnd` | the IBR-DTN daemon | `dtnd -i eth0` |
 | `dtninbox` | defines a folder, where incoming bundles are stored |  |
 | `dtnoutbox` | periodically sends files from an outbox folder | `dtnoutbox outboxSender1 outboxFolder/ dtn://host1/echo` |
